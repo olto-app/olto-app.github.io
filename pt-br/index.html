@@ -6,10 +6,15 @@
 <title>olto — seu diário de movimento</title>
 <meta name="description" content="Reúna caminhadas, treinos e movimento do dia a dia em um só diário. Reveja a semana e planeje a próxima se quiser. Beta grátis para iPhone.">
 <meta property="og:title" content="olto — seu diário de movimento">
-<meta property="og:description" content="Caminhadas, treinos e atividade do dia a dia em um diário. Beta grátis para iPhone com iOS 26.5 ou posterior.">
+<meta property="og:description" content="Caminhadas, treinos e atividade do dia a dia em um diário. Beta grátis para iPhone com iOS 27 ou posterior.">
 <meta property="og:image" content="../assets/og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://olto-app.github.io/pt-br/">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"olto","operatingSystem":"iOS 27","applicationCategory":"HealthApplication","description":"Um diário de movimento para iPhone: caminhadas, treinos e movimento do dia a dia de todos os seus dispositivos em uma visão tranquila. Feito com os seus dados e guardado no seu celular.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://olto-app.github.io/pt-br/","inLanguage":"pt-BR"}</script>
 <meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C0A08" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
@@ -25,7 +30,8 @@
 
 
 <div class="sky" aria-hidden="true"></div>
-<main>
+<a class="skip" href="#content">pular para o conteúdo</a>
+<main id="content">
   <header>
     <div class="languages" role="navigation" aria-label="Idiomas"><a lang="en" hreflang="en" href="../index.html">English</a> <a lang="es" hreflang="es" href="../es/index.html">Español</a> <a lang="de" hreflang="de" href="../de/index.html">Deutsch</a> <a lang="pt-BR" hreflang="pt-BR" href="index.html" aria-current="page">Português (Brasil)</a></div>
     <svg class="mark" viewBox="0 0 48 48" role="img" aria-label="olto">
@@ -36,7 +42,7 @@
     <p class="tag" style="font-family:var(--voice);font-style:italic;font-weight:400;font-size:30px;line-height:1.3;margin-top:22px"><span class="name">olto</span> é seu diário de movimento.</p>
     <p class="lede">Uma caminhada até o mercado, as tarefas de casa, uma aula de ioga ou uma corrida longa. Veja em um só lugar as atividades que você registra e os dados de saúde que decide compartilhar.</p>
     <p class="sub">Comece com seu iPhone. Reveja o que fez, anote como se sentiu e planeje uma semana que combine com sua rotina. Relógios e sensores são opcionais.</p>
-    <p style="margin:16px 0 0"><span class="pill">iPhone · iOS 26.5 ou posterior · beta grátis</span></p>
+    <p style="margin:16px 0 0"><span class="pill">iPhone · iOS 27 ou posterior · beta grátis</span></p>
   </header>
 
   <nav aria-label="Seções">
@@ -48,6 +54,7 @@
     <h2>O que você fez nesta semana?</h2>
     <div class="grid">
       <div class="card"><h3>Detecta suas atividades</h3><p>Com sua permissão, o olto pode detectar uma caminhada ou um passeio de bicicleta. Revise a atividade, mude o tipo, salve ou descarte.</p></div>
+      <div class="card"><h3>Qualquer dispositivo, uma tendência</h3><p>Um anel, um relógio, uma cinta cardíaca, uma balança, o intervals.icu ou só o seu celular. O olto lê cada fluxo de dados que cada um salva e junta tudo em uma tendência por medida: temperatura, VO₂máx, frequência cardíaca. Cada fonte aparece pelo nome.</p></div>
       <div class="card"><h3>Dois dispositivos no mesmo passeio</h3><p>Seu relógio pode ter registrado os batimentos e seu celular, o trajeto. Veja os registros relacionados no Diário e desfaça a combinação se eram passeios diferentes.</p></div>
       <div class="card"><h3>O que cabe no seu dia?</h3><p>Quando há dados suficientes, a página Hoje sugere duração, esforço e carga. Você escolhe o que cabe no seu dia.</p></div>
       <div class="card"><h3>Aprende com você</h3><p>Anote como se sente e avalie o esforço da sessão. Volte a uma atividade anterior para lembrar o que foi fácil ou o que gostaria de mudar na próxima vez.</p></div>
@@ -60,7 +67,7 @@
     <span class="eyebrow">o app</span>
     <h2>Cinco páginas, cinco perguntas.</h2>
     <div class="pages">
-      <div class="page"><span class="n">olto</span><span class="q">vamos começar?</span><p>Inicie um treino ou confira o que o olto detectou. Veja a atividade registrada hoje e a faixa sugerida para sua próxima sessão.</p></div>
+      <div class="page"><span class="n">olto</span><span class="q">vamos começar?</span><p>Onde você inicia um treino, ou deixa que ele comece sozinho. Mostra quanto você já fez hoje e quanto ainda resta no tanque.</p></div>
       <div class="page"><span class="n">Diário</span><span class="q">o que eu fiz?</span><p>Confira uma caminhada detectada, adicione uma sessão que esqueceu de registrar ou filtre o histórico por data, esporte ou equipamento.</p></div>
       <div class="page"><span class="n">Forma física</span><span class="q">aonde quero chegar?</span><p>Veja sua carga recente, ordene seus objetivos e monte um plano com os esportes, os dias e o tempo que escolher.</p></div>
       <div class="page"><span class="n">Você</span><span class="q">como estou?</span><p>Explore tendências de sono, frequência cardíaca e outras medições disponíveis. Abra uma capacidade para ver os dados de origem ou visite a página de alimentação e composição corporal.</p></div>
@@ -73,11 +80,14 @@
 
   <section id="beta-updates">
     <span class="eyebrow">novidades da beta</span>
-    <h2>Sua semana em detalhes.</h2>
+    <h2>Cada trajeto, cada fonte, seus próprios esportes.</h2>
     <div class="grid">
-      <div class="card"><h3>Descanso planejado, atividade registrada</h3><p>Um dia de descanso pode incluir ioga ou uma caminhada. A semana mostra a carga registrada ao lado do que você planejou.</p></div>
-      <div class="card"><h3>Seus objetivos em ordem</h3><p>O plano e a edição de objetivos usam a mesma lista numerada. Uma prova pode ficar em quarto lugar se outros objetivos forem mais importantes.</p></div>
-      <div class="card"><h3>De onde vem uma tendência</h3><p>Em Sinais vitais, a gordura corporal aparece como variação em relação às medições anteriores da mesma fonte. Em Testes e provas, toque no resultado para ver a capacidade correspondente.</p></div>
+      <div class="card"><h3>Seus trajetos, onde quer que tenham sido</h3><p>O mapa mostra cada trajeto GPS guardado no Saúde da Apple: uma maratona em outra cidade, uma trilha na montanha, o pedal longo do último verão. Uma prova feita uma vez em um trajeto salvo define o melhor tempo dele.</p></div>
+      <div class="card"><h3>Arquivos, todos de uma vez</h3><p>Escolha vários arquivos .fit ou .gpx juntos. Cada um se junta ao treino a que pertence, completando um trajeto GPS ou uma frequência cardíaca que faltava, ou vira um treino novo. Um GPX sem horários vira um percurso salvo.</p></div>
+      <div class="card"><h3>Seus próprios esportes</h3><p>Padel, boulder, uma aula de dança: dê um nome, escolha o símbolo, o tipo e as partes do corpo que ele trabalha. Ele fica junto dos seus outros esportes, e a carga vem da frequência cardíaca ou do tempo e do esforço que você sentiu.</p></div>
+      <div class="card"><h3>Frequência em repouso, de noite e de dia</h3><p>À noite, sua frequência estável mais baixa durante o sono. De dia, sua média acordado e em repouso. O olto calcula as duas com todos os dispositivos que você usa, e cada uma mostra a fonte.</p></div>
+      <div class="card"><h3>Qualquer sessão, qualquer plano</h3><p>Traga uma sessão do Zwift (.zwo), um arquivo ERG ou MRC, um treino FIT ou um plano em texto ou PDF. Formatos de arquivo são lidos por regras fixas; texto livre vai para o modelo no dispositivo, e você confere cada etapa antes de salvar. Um treinador no intervals.icu pode enviar planos direto para o olto.</p></div>
+      <div class="card"><h3>Sua semana em detalhes</h3><p>Toque na sua semana no Diário para ver o tempo por esporte, dia a dia, a sessão mais longa e o dia mais puxado, comparados com a sua semana normal.</p></div>
     </div>
   </section>
 
@@ -98,14 +108,14 @@
   <section id="sources">
     <span class="eyebrow">seus dispositivos</span>
     <h2>Use os dispositivos que você já tem.</h2>
-    <p class="note">Um Apple Watch, um anel, uma balança inteligente ou um app da Garmin, Polar, Oura ou WHOOP pode contribuir com as medições que salva no Saúde da Apple. Para ter mais detalhes, conecte um sensor diretamente ou importe o registro pelo intervals.icu.</p>
+    <p class="note">O olto lê o Saúde da Apple, então tudo o que é salvo lá conta: um Apple Watch, mas também Garmin, Polar, Oura, Whoop, uma balança inteligente ou qualquer app que salve treinos, sono ou frequência cardíaca. Para todos os detalhes de cada treino, há mais caminhos.</p>
     <div class="grid">
       <div class="card"><h3>Saúde da Apple</h3>
         <ul><li>Incorporado ao seu iPhone. Escolha quais dados compartilhar quando Health pedir.</li><li>O próprio movimento do seu celular, passos e GPS, além de tudo o que seu relógio, anel ou aplicativos salvam lá.</li><li>Sono, variabilidade da frequência cardíaca e frequência cardíaca em repouso vêm daqui e definem sua faixa diária.</li><li>Muitos aplicativos de relógio salvam apenas um resumo de cada treino: tempo, distância e frequência cardíaca média.</li></ul>
         <span class="best">Basta para: a maioria das pessoas, desde o primeiro dia.</span></div>
       <div class="card"><h3>intervals.icu</h3>
-        <ul><li>Uma plataforma de treinamento gratuita que recebe o arquivo original da Garmin, Suunto, Coros, Wahoo, Polar Flow, Zwift e mais.</li><li>Segundo a segundo: frequência cardíaca, potência, cadência, velocidade, altitude e voltas.</li><li>Funciona nas duas direções: sessões olto planejadas podem ser enviadas para o seu relógio.</li></ul>
-        <span class="best">Vale a pena para: um relógio não-Apple, um computador de bicicleta ou um medidor de potência.</span></div>
+        <ul><li>Uma plataforma de treinamento gratuita que recebe o arquivo original da Garmin, Suunto, Coros, Wahoo, Polar Flow, Zwift e mais.</li><li>Segundo a segundo: frequência cardíaca, potência, cadência, velocidade, altitude e voltas.</li><li>Funciona nas duas direções: sessões olto planejadas podem ser enviadas para o seu relógio.</li><li>Treine com um treinador: ele escreve suas sessões e planos no intervals.icu, o olto coloca tudo no seu calendário, em Hoje e no seu relógio, e devolve o que você fez.</li></ul>
+        <span class="best">Vale a pena para: um relógio não-Apple, um ciclocomputador, um medidor de potência ou um treinador.</span></div>
       <div class="card"><h3>Pareamento direto por Bluetooth</h3>
         <p>Em Equipamento, abra os dispositivos conectados e ative o sensor. Se ele transmitir por um serviço Bluetooth compatível, poderá ser pareado diretamente com o olto sem o app do fabricante. Por exemplo, cintas cardíacas, sensores de corrida para o tênis, medidores de potência ou cadência e bicicletas ergométricas, esteiras ou aparelhos de remo compatíveis.</p></div>
       <div class="card"><h3>Frequência cardíaca com AirPods Pro 3</h3>
@@ -154,11 +164,11 @@
     <span class="eyebrow">os números</span>
     <h2>De onde vêm os números.</h2>
     <div class="qa">
-      <div><h4>Leia as evidências</h4><p>Uma frequência cardíaca registrada, um valor estimado de condicionamento físico e uma carga planejada respondem perguntas diferentes. Detalhes da capacidade mostram as evidências disponíveis e o quão bem uma estimativa é conhecida.</p></div>
-      <div><h4>IA no dispositivo narra</h4><p>O modelo no dispositivo da Apple transforma esses números em frases simples. Ele lê; nunca calcula. Roda no seu iPhone, e o Private Cloud Compute da Apple é usado apenas se você ativá-lo.</p></div>
-      <div><h4>Sincero quando está adivinhando</h4><p>Uma estimativa é rotulada como uma. Um bom palpite rotulado supera um número impreciso que parece correto.</p></div>
-      <div><h4>Cada esporte conta</h4><p>Ciclismo, corrida, caminhada, trilha, remo, força, yoga e mais, cada um com sua própria carga, planos e revisão.</p></div>
-      <div><h4>Seus dados permanecem seus</h4><p>Seu diário vive no seu iPhone. Você escolhe quais dados de Saúde compartilhar e quais serviços opcionais conectar.</p></div>
+      <div><h3>Leia as evidências</h3><p>Uma frequência cardíaca registrada, um valor estimado de condicionamento físico e uma carga planejada respondem perguntas diferentes. Detalhes da capacidade mostram as evidências disponíveis e o quão bem uma estimativa é conhecida.</p></div>
+      <div><h3>Feito com seus dados, não com IA</h3><p>Cada número segue pesquisas publicadas e práticas consolidadas, e pode mostrar de onde veio. Nenhum modelo preenche lacunas, inventa valores ou diz o que você quer ouvir. Quando o olto escreve uma frase para você, o modelo da Apple no dispositivo só coloca os números em palavras.</p></div>
+      <div><h3>Sincero quando está adivinhando</h3><p>Uma estimativa é rotulada como uma. Um bom palpite rotulado supera um número impreciso que parece correto.</p></div>
+      <div><h3>Cada esporte conta</h3><p>Ciclismo, corrida, caminhada, trilha, remo, força, yoga e mais, cada um com sua própria carga, planos e revisão.</p></div>
+      <div><h3>Seus dados continuam seus</h3><p>Seu diário e o seu modelo vivem no seu iPhone, para você. Você escolhe quais dados do Saúde compartilhar e quais serviços opcionais conectar. O olto nunca coleta nem vende dados de ninguém; ele se sustenta com quem o usa.</p></div>
     </div>
   </section>
 
@@ -172,7 +182,7 @@
       <div style="display:grid;gap:10px">
         <p style="margin:0">Escaneie com a câmera do seu iPhone ou toque no botão do seu iPhone. Ele abre o app TestFlight da Apple, que instala o olto.</p>
         <p style="margin:0"><a class="btn" id="joinlink" href="https://testflight.apple.com/join/uTrXgEsq">entre no TestFlight</a></p>
-        <p class="note" id="joinnote" style="font-size:14px">Requer iOS 26.5 ou posterior. Ao enviar comentários, inclua o número da compilação, onde tocou e o que esperava ver.</p>
+        <p class="note" id="joinnote" style="font-size:14px">Requer iOS 27 ou posterior. Ao enviar comentários, inclua o número da compilação, onde tocou e o que esperava ver.</p>
       </div>
     </div>
   </section>
