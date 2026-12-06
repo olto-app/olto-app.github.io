@@ -6,10 +6,15 @@
 <title>olto — your movement journal</title>
 <meta name="description" content="Bring walks, workouts and everyday movement into one journal. See your week, review your activities and make a plan if you want one. Free iPhone beta.">
 <meta property="og:title" content="olto — your movement journal">
-<meta property="og:description" content="Walks, workouts and everyday movement in one journal. Free iPhone beta for iOS 26.5 or later.">
+<meta property="og:description" content="Walks, workouts and everyday movement in one journal. Free iPhone beta for iOS 27 or later.">
 <meta property="og:image" content="assets/og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://olto-app.github.io/">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"olto","operatingSystem":"iOS 27","applicationCategory":"HealthApplication","description":"A movement journal for iPhone: walks, workouts and everyday movement from every device in one calm picture. Built from your data, kept on your phone.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://olto-app.github.io/","inLanguage":"en"}</script>
 <meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0C0A08" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
@@ -25,7 +30,8 @@
 
 
 <div class="sky" aria-hidden="true"></div>
-<main>
+<a class="skip" href="#content">skip to content</a>
+<main id="content">
   <header>
     <div class="languages" role="navigation" aria-label="Languages"><a lang="en" hreflang="en" href="index.html" aria-current="page">English</a> <a lang="es" hreflang="es" href="es/index.html">Español</a> <a lang="de" hreflang="de" href="de/index.html">Deutsch</a> <a lang="pt-BR" hreflang="pt-BR" href="pt-br/index.html">Português (Brasil)</a></div>
     <svg class="mark" viewBox="0 0 48 48" role="img" aria-label="olto">
@@ -36,7 +42,7 @@
     <p class="tag" style="font-family:var(--voice);font-style:italic;font-weight:400;font-size:30px;line-height:1.3;margin-top:22px"><span class="name">olto</span> is your movement journal.</p>
     <p class="lede">A walk to the shops, housework, a yoga class or a long run. See the activities you record and the health data you choose to share in one place.</p>
     <p class="sub">Look back at what you did, add how it felt and plan a week that fits. Start with your iPhone. A watch or sensor is optional.</p>
-    <p style="margin:16px 0 0"><span class="pill">iPhone · iOS 26.5 or later · free beta</span></p>
+    <p style="margin:16px 0 0"><span class="pill">iPhone · iOS 27 or later · free beta</span></p>
   </header>
 
   <nav aria-label="Sections">
@@ -48,6 +54,7 @@
     <h2>What happened this week?</h2>
     <div class="grid">
       <div class="card"><h3>It notices when you move</h3><p>With the permissions you choose, olto can notice a walk or ride and offer it for review. Keep it, change the activity or dismiss it.</p></div>
+      <div class="card"><h3>Any device, one trend</h3><p>A ring, a watch, a chest strap, a scale, intervals.icu or just your phone. olto reads every stream each one saves and combines them into one trend per measure: temperature, VO₂max, heart rate. Each source is named.</p></div>
       <div class="card"><h3>Two devices on one outing</h3><p>A watch might have heart rate while your phone has the route. Review matching recordings in Journal and undo a merge if the sessions belong apart.</p></div>
       <div class="card"><h3>How much, today</h3><p>Today shows a suggested duration, effort and load when enough information is available. You choose what fits your day.</p></div>
       <div class="card"><h3>It learns from you</h3><p>Your daily check-in and effort ratings add context. Open an earlier session to remember what felt easy or what you want to change next time.</p></div>
@@ -60,7 +67,7 @@
     <span class="eyebrow">the app</span>
     <h2>Five pages, one question each.</h2>
     <div class="pages">
-      <div class="page"><span class="n">olto</span><span class="q">let's go</span><p>Start a workout or review what olto has detected. See the activity you have logged today and the suggested range for your next session.</p></div>
+      <div class="page"><span class="n">olto</span><span class="q">let's go</span><p>Where you start a workout, or let one start itself. It shows how much you've done today and how much is left in the tank.</p></div>
       <div class="page"><span class="n">journal</span><span class="q">what did I do?</span><p>Your activity diary. Review a found walk, log a session you missed or filter your history by date, sport or gear.</p></div>
       <div class="page"><span class="n">form</span><span class="q">where am I going?</span><p>See your recent activity load, rank your goals and build a plan around the days, sports and time you choose.</p></div>
       <div class="page"><span class="n">you</span><span class="q">where am I?</span><p>Explore sleep, heart rate and other available trends. Open a capacity for its evidence or visit the separate fueling and body composition page.</p></div>
@@ -73,11 +80,14 @@
 
   <section id="beta-updates">
     <span class="eyebrow">beta updates</span>
-    <h2>A closer look at your week.</h2>
+    <h2>Every route, every source, your own sports.</h2>
     <div class="grid">
-      <div class="card"><h3>Planned rest, recorded movement</h3><p>A rest day on the calendar can still include yoga or a walk. Your week shows the load you recorded alongside what you planned.</p></div>
-      <div class="card"><h3>Your priorities in order</h3><p>The plan and goal editor use the same numbered list. A race can come fourth if another goal matters more to you.</p></div>
-      <div class="card"><h3>Follow a trend back to its source</h3><p>Body fat in Vitals shows change against the same source’s earlier readings. On Tests and races, tap a result tile to see the capacity it supports.</p></div>
+      <div class="card"><h3>Your routes, wherever they were</h3><p>The map draws every GPS track Apple Health holds: a marathon in another city, a hike in the mountains, last summer's long ride. A race done once on a saved route sets its best time.</p></div>
+      <div class="card"><h3>Files, all at once</h3><p>Pick a handful of .fit or .gpx files together. Each one joins the workout it belongs to, filling in a missing GPS track or heart rate, or becomes a new one. A GPX without times becomes a saved course.</p></div>
+      <div class="card"><h3>Your own sports</h3><p>Padel, bouldering, a dance class: name it, pick its mark, its kind and the body areas it works. It sits with your other sports, and its load comes from heart rate or from time and how hard it felt.</p></div>
+      <div class="card"><h3>Resting heart rate, by night and by day</h3><p>At night, your lowest steady heart rate asleep. By day, your average while awake and calm. Both are worked out by olto from every device you wear, and each one names its source.</p></div>
+      <div class="card"><h3>Any session, any plan</h3><p>Bring in a session from Zwift (.zwo), an ERG or MRC file, a FIT workout, or a plan as text or PDF. File formats are read by fixed rules; plain words go to the on-device model, and you check every step before it is saved. A coach on intervals.icu can send plans straight to olto.</p></div>
+      <div class="card"><h3>A closer look at your week</h3><p>Tap your week in Journal to see time by sport, day by day, the longest session and the hardest day, against your usual week.</p></div>
     </div>
   </section>
 
@@ -98,14 +108,14 @@
   <section id="sources">
     <span class="eyebrow">your devices</span>
     <h2>Works with what you have.</h2>
-    <p class="note">An Apple Watch, a ring, a smart scale or an app from Garmin, Polar, Oura or WHOOP can contribute the readings it saves in Apple Health. For more detail, connect a sensor directly or import the recording through intervals.icu.</p>
+    <p class="note">olto reads Apple Health, so anything that writes to it counts: an Apple Watch, but also Garmin, Polar, Oura, Whoop, a smart scale or any app that saves workouts, sleep or heart rate there. For the full detail of each workout, there are more ways in.</p>
     <div class="grid">
       <div class="card"><h3>Apple Health</h3>
         <ul><li>Built into your iPhone. Choose which data to share when Health asks.</li><li>Your phone's own motion, steps and GPS, plus whatever your watch, ring or apps save there.</li><li>Sleep, heart rate variability and resting heart rate come from here and set your daily range.</li><li>Many watch apps save only a summary of each workout: time, distance, average heart rate.</li></ul>
         <span class="best">Enough for: most people, from day one.</span></div>
       <div class="card"><h3>intervals.icu</h3>
-        <ul><li>A free training platform that receives the original file from Garmin, Suunto, Coros, Wahoo, Polar Flow, Zwift and more.</li><li>Second-by-second heart rate, power, cadence, speed, altitude and laps.</li><li>Works both ways: sessions olto plans can travel on to your watch.</li></ul>
-        <span class="best">Worth it for: a non-Apple watch, a bike computer or a power meter.</span></div>
+        <ul><li>A free training platform that receives the original file from Garmin, Suunto, Coros, Wahoo, Polar Flow, Zwift and more.</li><li>Second-by-second heart rate, power, cadence, speed, altitude and laps.</li><li>Works both ways: sessions olto plans can travel on to your watch.</li><li>Train with a coach: a coach writes your sessions and plans on intervals.icu, olto puts them on your calendar, Today and your watch, and sends back what you did.</li></ul>
+        <span class="best">Worth it for: a non-Apple watch, a bike computer, a power meter or a coach.</span></div>
       <div class="card"><h3>Direct Bluetooth pairing</h3>
         <p>In Gear, open connected devices and wake your sensor. If it broadcasts a supported Bluetooth service, you can pair it directly with olto without the manufacturer's app. Examples include heart-rate straps, running foot pods, cycling power and cadence sensors, and compatible indoor bikes, treadmills or rowers.</p></div>
       <div class="card"><h3>Heart rate with AirPods Pro 3</h3>
@@ -154,11 +164,11 @@
     <span class="eyebrow">how it thinks</span>
     <h2>Where the numbers come from.</h2>
     <div class="qa">
-      <div><h4>Read the evidence</h4><p>A recorded heart rate, an estimated fitness value and a planned load answer different questions. Capacity details show the available evidence and how well an estimate is known.</p></div>
-      <div><h4>On-device AI narrates</h4><p>Apple's on-device model turns those numbers into plain sentences. It reads; it never calculates. It runs on your iPhone, and Apple's Private Cloud Compute is used only if you switch it on.</p></div>
-      <div><h4>Honest when it's guessing</h4><p>An estimate is labelled as one. A labelled good guess beats a precise-looking wrong number.</p></div>
-      <div><h4>Every sport counts</h4><p>Cycling, running, walking, hiking, rowing, strength, yoga and more, each with its own load, plans and review.</p></div>
-      <div><h4>Your data stays yours</h4><p>Your journal lives on your iPhone. You choose which Health data to share and which optional services to connect.</p></div>
+      <div><h3>Read the evidence</h3><p>A recorded heart rate, an estimated fitness value and a planned load answer different questions. Capacity details show the available evidence and how well an estimate is known.</p></div>
+      <div><h3>Built from your data, not from AI</h3><p>Every number follows published research and established practice, and can show where it came from. No model fills a gap, invents a value or tells you what you want to hear. Where olto writes a sentence for you, Apple's on-device model only puts the numbers into words.</p></div>
+      <div><h3>Honest when it's guessing</h3><p>An estimate is labelled as one. A labelled good guess beats a precise-looking wrong number.</p></div>
+      <div><h3>Every sport counts</h3><p>Cycling, running, walking, hiking, rowing, strength, yoga and more, each with its own load, plans and review.</p></div>
+      <div><h3>Your data stays yours</h3><p>Your journal and the model of you live on your iPhone, for you. You choose which Health data to share and which optional services to connect. olto never harvests or sells anyone's data; it earns from people using it.</p></div>
     </div>
   </section>
 
@@ -172,7 +182,7 @@
       <div style="display:grid;gap:10px">
         <p style="margin:0">Scan with your iPhone camera, or tap the button on your iPhone. It opens Apple's TestFlight app, which installs olto.</p>
         <p style="margin:0"><a class="btn" id="joinlink" href="https://testflight.apple.com/join/uTrXgEsq">join on TestFlight</a></p>
-        <p class="note" id="joinnote" style="font-size:14px">Requires iOS 26.5 or later. To send feedback, include the build number, what you tapped and what you expected to see.</p>
+        <p class="note" id="joinnote" style="font-size:14px">Requires iOS 27 or later. To send feedback, include the build number, what you tapped and what you expected to see.</p>
       </div>
     </div>
   </section>

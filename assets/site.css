@@ -19,6 +19,7 @@ main{max-width:680px;margin:-20px auto 0;display:grid;gap:52px;position:relative
 .name{font-family:var(--word);font-style:italic;font-weight:400;font-size:1.25em;letter-spacing:.005em;-webkit-text-stroke:.35px currentColor}
 .voice{font-family:var(--voice);font-style:italic;font-weight:400}
 .card p.voice,.note.voice{font-size:18px;line-height:1.5}
+.skip{position:absolute;left:-999px;top:8px;z-index:3;background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;border:1px solid var(--rule)}.skip:focus{left:20px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .word{font-family:var(--word);font-style:italic;font-weight:400;font-size:76px;line-height:.95;margin:10px 0 0;letter-spacing:-.01em}
 .tag{font-family:var(--voice);font-style:italic;font-weight:300;font-size:30px;line-height:1.25;margin:12px 0 0}
@@ -46,7 +47,7 @@ section{display:grid;gap:20px;scroll-margin-top:60px}
 .page p{margin:0;grid-column:2;grid-row:1 / span 2}
 @media (max-width:480px){.page{grid-template-columns:1fr}.page p{grid-column:1;grid-row:auto}}
 .qa{display:grid;gap:18px}
-.qa h4{font-size:16px;font-weight:500;margin:0 0 3px}
+.qa h3{font-size:16px;font-weight:500;margin:0 0 3px}
 .qa p{margin:0}
 ol.steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
 ol.steps li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:12px}
