@@ -24,12 +24,12 @@
     <div class="languages" role="navigation" aria-label="Languages"><a lang="en" hreflang="en" href="privacy.html" aria-current="page">English</a> <a lang="es" hreflang="es" href="es/privacy.html">Español</a> <a lang="de" hreflang="de" href="de/privacy.html">Deutsch</a> <a lang="pt-BR" hreflang="pt-BR" href="pt-br/privacy.html">Português (Brasil)</a></div>
   <a href="./" aria-label="olto home"><img class="mark" src="assets/mark.svg" alt=""></a>
   <h2 style="margin-top:18px">Privacy</h2>
-  <p class="sub">Last updated 27 September 2026 · applies to the olto iPhone app, beta included.</p>
+  <p class="sub">Last updated 22 December 2026 · applies to the olto iPhone app, beta included.</p>
 </header>
 
 <section>
   <h3>The short version</h3>
-  <p class="note">Your training stays on your iPhone. olto has no account, no ads, no analytics and no tracking. Nothing is sold or shared. Data leaves the phone only through services you switch on yourself, listed below.</p>
+  <p class="note">Your training stays on your iPhone. olto has no account, no ads, no analytics and no tracking. Nothing is sold. Data leaves the phone only through the connections listed below, and only for what each one does.</p>
 </section>
 
 <section>
@@ -43,11 +43,14 @@
 </section>
 
 <section>
-  <h3>What can leave the phone, only if you switch it on</h3>
+  <h3>What can leave the phone</h3>
   <div class="grid">
-    <div class="card"><h3>iCloud backup</h3><p>A backup archive of your olto data in your own iCloud storage, readable only by your Apple account.</p></div>
-    <div class="card"><h3>intervals.icu</h3><p>With your own API key: activities you choose to send, or activities and wellness readings brought in from your intervals.icu account. The key stays in the iPhone's Keychain.</p></div>
-    <div class="card"><h3>Weather</h3><p>The workout's location is sent to Open-Meteo to look up the weather at the start. Open-Meteo needs no account and receives no identity.</p></div>
+    <div class="card"><h3>iCloud backup</h3><p>Optional. An encrypted backup of your olto data in your own iCloud storage. Only devices signed in to your Apple Account can open it.</p></div>
+    <div class="card"><h3>intervals.icu</h3><p>Optional. With your own intervals.icu account: activities you choose to send, or activities and wellness readings brought in from it. The key or sign-in stays in the iPhone's Keychain.</p></div>
+    <div class="card"><h3>Weather</h3><p>When a workout has a location, olto sends that location to Open-Meteo to look up the weather. It sends no name, account or health data. Open-Meteo keeps server logs, which can include coordinates, for up to 90 days. To stop this, switch off location access for olto in iOS Settings.</p></div>
+    <div class="card"><h3>Your own AI model</h3><p>Off by default. If you add your own key for Anthropic, OpenAI, Google Gemini, OpenRouter or another service, olto sends it the words you type and only the kinds of information you allow: sports, training zones and load, goals and plan, or gear. Sleep, heart rate recordings and routes are not sent. The provider's own privacy terms apply.</p></div>
+    <div class="card"><h3>Apple Private Cloud Compute</h3><p>Off by default. If you allow it, some answers are worked out on Apple's servers under Apple's privacy terms instead of on the phone.</p></div>
+    <div class="card"><h3>Exercise pictures</h3><p>Some exercise photos are downloaded from GitHub when you open them. GitHub sees your internet address, as with any web page, and nothing about your training.</p></div>
     <div class="card"><h3>Sensors</h3><p>Heart rate straps, power meters and Polar devices connect over Bluetooth, directly to the phone.</p></div>
   </div>
 </section>
